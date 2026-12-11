@@ -21,7 +21,7 @@ OM Kamera 是适配 **索尼 PlayMemories Camera Apps 机型**（2012–2016 年
 | 中文模式下改用内置字体绘制，粗体用伪粗体模拟 | `app/src/main/java/com/github/ronyx2/omkamera/OverlayView.java` |
 | 第三方许可补充 Noto Sans SC（SIL OFL 1.1） | `app/src/main/assets/third_party_licenses.txt` |
 
-**尚未中文化**的部分（中文模式下按英文显示）：
+**尚未中文化**的部分（中文模式下按英文显示，图片没全部替换QAQ，只展示了大部分）：
 
 * 浏览器遥控页 `assets/remote_en.html`、调试页 `assets/debug_en.html`
 * MCP 工具描述 `assets/mcp_tools_en.json`（工具名与参数仍是德文键名，与上游一致）
