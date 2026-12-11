@@ -2035,7 +2035,7 @@ public class Ui {
             }
         }));
 
-        out.add(Row.action("Sprache / Language", L.CHOICES[Math.max(0, Math.min(2, prefs.getInt("lang", 0)))], new Runnable() {
+        out.add(Row.action("Sprache / Language", L.CHOICES[Math.max(0, Math.min(L.CHOICES.length - 1, prefs.getInt("lang", 0)))], new Runnable() {
             @Override
             public void run() {
                 int v = (prefs.getInt("lang", 0) + 1) % L.CHOICES.length;

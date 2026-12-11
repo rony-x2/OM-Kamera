@@ -1,5 +1,9 @@
 # OM Kamera
 
+> **简体中文说明：[README.zh-CN.md](README.zh-CN.md)** — this branch adds a Simplified Chinese
+> user interface (see the Chinese README for what was changed, how to build and how to maintain the
+> translation and the bundled font).
+
 Open camera software for **Sony cameras with PlayMemories Camera Apps** – 28 models from 2012 to
 2016, from the NEX-5R to the a6500 and RX100 V. OM Kamera replaces the whole shooting interface –
 live view, menus, Fn menu, sequences – **without flashing**: it runs as an app on top of Sony's
@@ -12,7 +16,7 @@ as Claude use tools, so you can ask the assistant in plain language and it opera
 Tested on the a6000 and a7II; it should run on all PlayMemories cameras – see [Cameras](#cameras),
 reports welcome.
 
-The display is available in **English and German** (Setup → Sprache / Language).
+The display is available in **German, English and Chinese** (Setup → Sprache / Language).
 
 > Status: personal project, works well on the author's cameras. Use at your own risk –
 > the app talks to undocumented camera interfaces.
