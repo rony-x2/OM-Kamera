@@ -1,0 +1,757 @@
+# OM Kamera：德语显示文本 -> 中文。行首行尾空格有意义，写作 \s。
+  Hochformat	 竖屏
+ (App-Optionen nach Neustart)	 (应用选项于重启后)
+ (Bild 	 (照片 
+ (Maximum erreicht)	 (已达上限)
+ (nicht abgeglichen)	 (未同步)
+ (Versuch)	 (实验)
+ (Warteschlange 	 (队列 
+ auf der Karte	 在存储卡上
+ Aufnahmen)	 张)
+ aus Mein Menü entfernt	 已从我的菜单移除
+ bei 	 在 
+ belegt	 已分配
+ Bild(er)	 张照片
+ Bilder	 张照片
+ Bilder alle 	 张照片每 
+ Bilder verrechnen	 张照片合成
+ Bilder, 	 张照片，
+ Bilder, als RAW gespeichert	 张照片，已存为 RAW
+ Bilder, Schrittweite 	 张照片，步长 
+ Bilder, Stufe 	 张照片，级差 
+ Bilder/s	 张/秒
+ Bildern	 张照片
+ daneben (	 关闭 (
+ dauert etwa 	 约需 
+ eingereiht	 已排队
+ Einstellungen gesichert	 设置已备份
+ erhalten)	 已收到)
+ fehlgeschlagen: 	 失败：
+ fertig: 	 完成：
+ geladen	 已载入
+ geladen, 	 已载入，
+ geleert	 已清空
+ gesendet	 已发送
+ gespeichert	 已保存
+ hat eine andere Größe	 尺寸不同
+ in 	 在 
+ ist leer	 为空
+ mit 	 使用 
+ mm (Festbrennweite)	 mm (定焦)
+ ms, schreiben 	 ms, 写入 
+ nach	 慢
+ nicht anlegbar	 无法创建
+ nicht bestätigt	 未确认
+ nicht einstellbar	 不可调
+ nicht lesbar	 无法读取
+ nicht verfügbar	 不可用
+ offen	 待处理
+ RAWs verrechnen	 张 RAW 合成
+ s (längste Zeit = Intervall − Pause)	 秒 (最长时间 = 间隔 − 暂停)
+ s + Pause)	 秒 + 暂停)
+ s nach dem Drehen	 秒后转动
+ s verlängert (Belichtung 	 秒延长 (曝光 
+ sind mindestens 2 ARW-Dateien nötig	 至少需要 2 个 ARW 文件
+ Sommerzeit	 夏令时
+ vor	 快
+ weitere	 更多
+ Werte	 数值
+ Werte nicht übernommen	 数值未应用
+ wird in der App nicht unterstützt	 本应用不支持
+ wird nicht unterstützt	 不支持
+ · Film 	 · 视频 
+ · Fokus 	 · 对焦 
+ · geht 	 · 运行 
+ · nächste 	 · 下次 
+ · nächste in 	 · 下次在 
+ · Pause zu kurz!	 · 暂停过短！
+ · Rest 	 · 剩余 
+ · stimmt	 · 正确
+ – App rechnet mit der richtigen Zeit	 – 应用按正确时间计算
+ – Kamera bleibt so lange an	 – 相机将保持开机到此时间
+%02d:%02d Uhr	%02d:%02d
+(leer)	(空)
+) um 	) 于 
+, Akku nur 	, 电量仅 
+, bitte einmal von Hand stellen (Prüfung des Weges)	, 请手动设置一次 (用于验证流程)
+, danach 	, 之后 
+, Grenze 	, 上限 
+, Intervall 	, 间隔 
+, jetzt 	, 现在 
+, Objektiv 	, 镜头 
+, Sommerzeit aus	, 夏令时关
+, Sommerzeit ein	, 夏令时开
+1 Bild	1 张
+1 Stufe länger	长 1 级
+1/(1,5 × Brennweite), Standard	1/(1.5 × 焦距), 标准
+2. Verschlussv.	后帘
+2. Vorhang	后帘同步
+24 MP (voll)	24 MP (全画幅)
+3 Bilder	3 张
+3×3 Raster	3×3 网格
+4 (kaum schneller)	4 (几乎不快)
+8 Bit, dauert Minuten	8 位, 需数分钟
+: an dieser Kamera nicht verfügbar	： 本相机不可用
+: gerade nicht verfügbar	： 当前不可用
+: gesperrt	： 已锁定
+: nicht verfügbar	： 不可用
+: war 	： 曾为 
+:00 Uhr	:00
+A-Mount (Adapter)	A 卡口 (转接环)
+abgebrochen (App beendet)	已取消 (应用已退出)
+abgebrochen (Kamera verschiebt den Fokus nicht)	已取消 (相机不移动焦点)
+abgeglichen um 	 已同步于 
+Abgleich läuft bereits	同步已在进行
+Ablauf abgebrochen	序列已取消
+Ablauf beim Auslösen	按下即执行序列
+Ablauf läuft bereits	序列已在进行
+Abweichung 	偏差 
+Achtung	注意
+Achtung, Versuch: 	注意, 实验性：
+Addition fehlgeschlagen bei Bild 	 合成失败, 第 
+Addition ohne Ergebnis bei Bild 	 合成无结果, 第 
+Addition ok: 	 合成成功：
+AE-Speicher gesperrt	AE 已锁定
+AEL halten	AEL 按住
+AEL umschalten	AEL 切换
+AF-Feld	AF 区域
+AF-Modus	AF 模式
+AF/MF umschalten	AF/MF 切换
+Akku fast leer	电量将尽
+Akkuanzeige	电量显示
+Aktuelle Brennweite	当前焦距
+Aktuelle Einstellungen hier speichern	在此保存当前设置
+alle Bilder	所有照片
+Alle Infos	全部信息
+Alles auf Karte sichern	全部备份到存储卡
+als 	 作为 
+als DNG	 作为 DNG
+An dieser Kamera nicht möglich	本相机不支持
+Anmeldung abgelehnt (	登录被拒 (
+Anschluss	卡口
+Ansicht (Taste DISP)	显示 (DISP 按钮)
+Antwort passt nicht zur Anfrage	响应与请求不符
+Anzahl der Aufnahmen	拍摄张数
+App (mit Fokusanzeige)	应用 (含对焦显示)
+App beenden	退出应用
+App-Liste: nach dem Beenden innerhalb 20 s Applikation öffnen	应用列表： 退出后 20 秒内打开应用程序
+App-Version	应用版本
+Aquarell	水彩画
+Auch Ergebnisse (OMKAMERA)	同时处理结果 (OMKAMERA)
+Aufhellblitz	补光闪光
+Aufnahme	拍摄
+Aufnahme-Anzeige	拍摄显示
+Aufnahmeablauf (App)	拍摄流程 (应用)
+Aufnahmeintervall	拍摄间隔
+Aus	关
+Aus (nachführen)	关 (跟随)
+Auslösen abgelehnt	释放被拒
+Auslöser startet, erneut drücken bricht ab	快门启动, 再按取消
+Auslöser-Steuerung	快门控制
+Auslöser-Steuerung steht auf „Kamera direkt“	快门控制设为相机直接
+Automatisch abgleichen im WLAN	在 Wi-Fi 下自动同步
+außerhalb	之外
+AVIF (Versuch)	AVIF (实验)
+Baureihe	系列
+Bedienung	操作
+Belichtung	曝光
+Belichtung festhalten	锁定曝光
+Belichtung/Farbe	曝光/色彩
+Belichtungs- und Fokushilfen	曝光与对焦辅助
+Belichtungskorrektur	曝光补偿
+Belichtungskorrektur am Ende des Bereichs (±5 EV)	曝光补偿已到范围末端 (±5 EV)
+Belichtungsreihe 	包围曝光 
+Belichtungsreihe+	包围曝光+
+Belichtungsreihe+ gestartet: 	包围曝光+ 已启动：
+Belichtungsstufe	曝光级差
+Belichtungszeit	快门速度
+Benutzer	自定义
+Benutzer 1	自定义 1
+Benutzer 2	自定义 2
+Benutzer 3	自定义 3
+Benutzertaste (Standard: C1)	自定义按钮 (默认： C1)
+Benutzertasten	自定义按钮
+Benutzertasten zurückgesetzt	自定义按钮已重置
+Bild	照片
+Bildeffekt	照片效果
+Bilder	照片
+Bildfolge	驱动
+Bildfolgemodus	驱动模式
+Bildgröße	图像尺寸
+Bildprozessor	图像处理器
+Bildqualität	图像质量
+Bildstabilisator	防抖
+Bildstabilisator (OSS) nutzen	使用防抖 (OSS)
+Binärmodus abgelehnt	二进制模式被拒
+Blau	蓝
+Blende	光圈
+Blendenring	光圈环
+Blitz	闪光
+Blitz aus	闪光关
+Blitz ausklappen	弹出闪光灯
+Blitz nicht bereit	闪光未就绪
+Blitzkorrektur	闪光补偿
+Blitzmodus	闪光模式
+Breit	广角
+Brennweite	焦距
+BULB konnte nicht gestartet werden	无法启动 BULB
+BULB läuft 	BULB 运行中 
+BULB nicht gestartet	BULB 未启动
+BULB-Timer	BULB 定时器
+BW Schwarzweiß	黑白
+Datei	文件
+Datei nicht lesbar	文件无法读取
+Datei nicht lesbar: 	文件无法读取：
+Daten n. anz.	无信息
+Daten nicht lesbar	数据无法读取
+Dauer etwa	约需
+Debug-Server	调试服务器
+Dekoder-Fehler 	解码器错误 
+Diagonal + Quadrat	对角 + 方形
+Drahtlos	无线
+DRO-Reihe	DRO 包围
+Durchreiche ok: 	透传成功：
+Dämmerung	暮光
+Effekt	效果
+Eigene	自定义
+Eigene Einstellung	自定义设置
+Ein	开
+Ein (AEL)	开 (AEL)
+Ein · Code 	开 · 代码 
+Ein · Token 	开 · 令牌 
+Ein, 	开,
+Ein, bleibt bis Tastendruck	开, 保持到按键
+Ein, wartet auf WLAN	开, 等待 Wi-Fi
+Eingeben am PC	在电脑上输入
+einmal am Anfang	开始时一次
+Einrichten	设置
+Einstellung	设置
+Einzelbild	单张
+entwickelt, sRGB	已显影, sRGB
+Entwicklung fehlgeschlagen	显影失败
+Entwicklung nativ fehlgeschlagen (	原生显影失败 (
+Extrafein	超精细
+Farbe/Farbton	色彩/色调
+Farbraum	色彩空间
+Farbtemp.	色温
+Farbtemperatur	色温
+Fehler	错误
+Fehler beim Öffnen: 	打开时出错：
+Fehler: 	错误：
+Fein	精细
+Feld	区域
+Fernsteuerung (Browser)	遥控 (浏览器)
+Fernsteuerung oder Debug-Seite	遥控或调试页面
+Fernzugriff	远程访问
+fertig (Unendlich erreicht)	完成 (已达无穷远)
+Film	视频
+Film OMKAMERA/	视频 OMKAMERA/
+FL Film, ruhig und kühl	FL 胶片, 平静清冷
+Flex. Spot	自由点
+Fn-Menü (leere Plätze werden ausgeblendet)	Fn 菜单 (空位将隐藏)
+Fn-Menü einrichten	设置 Fn 菜单
+Fn-Menü ist leer: unter Einstellung → Fn-Menü einrichten belegen	Fn 菜单为空： 请在 设置 → 设置 Fn 菜单 中分配
+Fn-Menü zurückgesetzt	Fn 菜单已重置
+Fn-Raster	Fn 网格
+Fokus	对焦
+Fokus-Assistent	对焦辅助
+Fokus-Haltetaste	对焦保持按钮
+Fokus-Haltetaste (Objektiv)	对焦保持按钮 (镜头)
+Fokus-Peaking	峰值对焦
+Fokus-Peaking ein/aus	峰值对焦开/关
+Fokus-Peaking: 	峰值对焦：
+Fokus-Stacking	对焦堆栈
+Fokus-Stacking höchstens 	对焦堆栈最多 
+Fokus: 	对焦：
+Fokusfeld	对焦区域
+Fokusfeld gesperrt	对焦区域已锁定
+Fokusfeld in der Mitte	对焦区域居中
+Fokusfeld verschieben	移动对焦区域
+Fokusfeld zur Mitte	对焦区域回中
+Fokusfelder anzeigen	显示对焦区域
+Fokuslupe	对焦放大
+Fokuslupe 	放大 
+Fokuslupe an dieser Kamera nicht verfügbar	本相机不支持对焦放大
+Fokusmodus AF/MF	对焦模式 AF/MF
+Fokusreihe	对焦包围
+Fokusreihe 	对焦包围 
+Fokusreihe an dieser Kamera nicht möglich (kein Fokusantrieb)	本相机无法进行对焦包围 (无对焦驱动)
+Fokusreihe gestartet: 	对焦包围已启动：
+Fokusreihe: Diese Kamera kann den Fokus für Apps nicht verschieben	对焦包围： 本相机无法为应用移动焦点
+Format	格式
+Formatmarkierung	画幅标记
+FTP ist noch nicht eingerichtet (Fernsteuerungsseite im Browser)	FTP 尚未设置 (浏览器中的遥控页面)
+FTP wird geprüft …	正在检查 FTP …
+FTP-Verbindung in Ordnung	FTP 连接正常
+FTP-Verbindung in Ordnung: 	FTP 连接正常：
+FTP-Übertragung	FTP 传输
+für 	用于 
+Für den BULB-Timer Modus M und Verschlusszeit BULB einstellen	使用 BULB 定时器请选择模式 M 并将快门速度设为 BULB
+Für Langzeit-Zeitraffer Modus M und Verschlusszeit BULB einstellen	长曝光延时摄影请选择模式 M 并将快门速度设为 BULB
+Geladen	已载入
+Gelb	黄
+gerade nicht verfügbar	当前不可用
+Geschwindigkeit	速度
+Gesicht	人脸
+Gesichtserkennung	人脸检测
+Gespeichert	已保存
+Gespeichert: 	已保存：
+gestellt um 	设置为 
+gestellt, aber zurückgelesen 	已设置, 但回读为 
+gibt es hier nicht	此处不可用
+Gilt ab dem nächsten Start der App	下次启动应用后生效
+Gitterlinien	网格线
+Gitterlinien ein/aus	网格线开/关
+Glühlampe	白炽灯
+Goldener Schnitt	黄金分割
+Grenze jetzt	立即限制
+Grenze nach Brennweite	按焦距限制
+Größe	尺寸
+Größe der Anzeige	显示尺寸
+Haupt	主
+HDR ohne Bild	HDR 无照片
+HDR ok: 	HDR 正常：
+HDR-Entwicklung fehlgeschlagen	HDR 显影失败
+HDR-Gemälde	HDR 绘画
+HEIC (Versuch)	HEIC (实验)
+HEIC/AVIF (Versuch)	HEIC/AVIF (实验)
+Hell	浅色
+Helligkeit	亮度
+Herbstlaub	秋叶
+Histogramm	直方图
+Histogramm ein/aus	直方图开/关
+Histogramm …	直方图 …
+Hoch	高
+Hochkontr.-Mono	高对比黑白
+Holy Grail (Belichtung nachführen)	圣杯 (跟随曝光)
+Holy Grail braucht den Modus M	圣杯需要模式 M
+Holy Grail ist aus	圣杯已关闭
+Holy Grail: Referenz dunkler	圣杯： 参考更暗
+Holy Grail: Referenz heller	圣杯： 参考更亮
+Im Modus 	在模式 
+in der Fernsteuerung (Browser)	在遥控中 (浏览器)
+IN Matt, gedämpft	IN 哑光, 柔和
+Info	信息
+Inhalt	内容
+Intervall	间隔
+Intervall 	间隔 
+Intervall auf 	间隔延长至 
+Intervall startet in 	间隔将于 
+Intervall-Rampe starten	启动间隔渐变
+Intervall-Rampe: 	间隔渐变：
+Intervallaufnahme	间隔拍摄
+Intervallaufnahme gestartet: 	间隔拍摄已启动：
+IP-Adresse	IP 地址
+ISO höchstens	ISO 上限
+ISO mindestens	ISO 下限
+ISO-Automatik mit Mindestzeit (App)	自动 ISO 带最低快门速度 (应用)
+ISO-Empfindlichkeit	ISO 感光度
+ISO-Werte unbekannt	ISO 数值未知
+Ja (OSS im Objektiv)	是 (镜头内 OSS)
+Ja (Power Zoom)	是 (电动变焦)
+Jetzt abgleichen (Zeitserver)	立即同步 (时间服务器)
+Kamera	相机
+Kamera (M)	相机 (M)
+Kamera direkt	相机直接
+Kamera hat das Stellen abgelehnt (Code 	相机拒绝设置时钟 (代码 
+Kamera konnte nicht geöffnet werden	无法打开相机
+Kamera nicht offen	相机未打开
+Kamera-Ton	相机音
+Kamera-Verarbeitung (Versuch)	相机处理 (实验)
+Karte fast voll	存储卡即将满
+Karte voll	存储卡已满
+kein Fokusantrieb für Apps	应用无对焦驱动
+kein RAW-Rückruf nach 20 s (	20 秒后无 RAW 回调 (
+kein WLAN	无 Wi-Fi
+kein Wochentag gewählt	未选择星期
+kein Zeitraffer aktiv	无延时摄影运行中
+keine Antwort vom Zeitserver	时间服务器无响应
+keine ARW auf der Karte	卡上无 ARW
+keine ARW-Datei gefunden (Bildqualität RAW oder RAW+JPEG?)	未找到 ARW 文件 (图像质量为 RAW 或 RAW+JPEG?)
+Keine Datei 	无文件 
+keine Daten	无数据
+keine Daten (Adapter oder manuelles Objektiv)	无数据 (转接环或手动镜头)
+Keine Einstellungen verfügbar	无可用设置
+Keine Funktion	无功能
+keine Langzeiten, nach 30" folgt BULB	无长时间曝光, 30" 后为 BULB
+keine RAW-Daten gefunden	未找到 RAW 数据
+keine TIFF/ARW-Datei	无 TIFF/ARW 文件
+Kerne für AVIF	AVIF 核心数
+Klar	清晰
+Kleinbild-Äquivalent	全画幅等效
+Kleinste Blende	最小光圈
+Kompression fehlgeschlagen (	压缩失败 (
+Kontrast	对比度
+Kreativer Look	创意外观
+Kreativmodus	创意风格
+kürzeste	最短
+Laden und anwenden	载入并应用
+Landschaft	风景
+Langsam	慢
+Langsamer	更慢
+Langz. 2. V.	慢速后帘
+Langzeiten (mit BULB, Zeit von der App)	长时间曝光 (用 BULB, 由应用计时)
+Langzeiten nach 30"	30" 后的长时间曝光
+Langzeiten: 	长时间曝光：
+Langzeitsync.	慢速同步
+Lebhaft	鲜艳
+lesen 	读取 
+Letzte 	最近 
+Letzte Zeit entfernen	移除最近时间
+Letzter Abgleich	上次同步
+Letzter Versuch	上次尝试
+Letztes RAW als 	最近 RAW 存为 
+Letztes RAW umwandeln	转换最近 RAW
+Leuchtst.	荧光
+Leuchtst. kalt	荧光 冷白
+Leuchtst. neutral	荧光 中性白
+Leuchtst. Tag	荧光 日光
+Leuchtst. warm	荧光 暖白
+Lichter überbelichtet	高光过曝
+Lichtstärke	最大光圈
+Live-Bild-Anzeige	实时取景显示
+Läuft	运行中
+läuft bereits	已在运行
+läuft: 	运行中：
+Löschtaste	删除按钮
+Löschtaste entfernt den gewählten Posten	删除按钮移除所选项目
+Maximum	最大
+MCP-Schnittstelle (KI)	MCP 接口 (AI)
+MCP-Token erneuern	更新 MCP 令牌
+Mehrbild-Rauschminderung	多帧降噪
+Mein Menü	我的菜单
+Menü Applikation	菜单应用程序
+Menü und Fn-Menü	菜单与 Fn 菜单
+Messmethode	测光模式
+Messung	测光
+MF-Hilfe (Lupe am Fokusring)	MF 辅助 (对焦环放大)
+mindestens 2 Dateien	至少 2 个文件
+Mindestpause zwischen Bildern	照片间最短暂停
+Mindestverschlusszeit	最低快门速度
+Miniatur	微缩景观
+Mitte	中央
+Mittel	中间
+Mittel-AF-Verriegelung aus	中央锁定 AF 关
+Mittel-AF-Verriegelung gerade nicht möglich	中央锁定 AF 当前不可用
+Mittel-AF-Verriegelung gibt es hier nicht	此处无中央锁定 AF
+Mittel-AF-Verriegelung: Motiv in die Mitte, Auslöser halb drücken	中央锁定 AF： 将主体置于中央, 半按快门
+Mittelmarkierung	中央标记
+Mitteltaste	中央按钮
+Mitteltaste: Fokusfeld „Flex. Spot“ wählen, dann verschiebt sie das Feld	中央按钮： 选择对焦区域自由点, 然后由它移动区域
+Mittelwert	平均
+Mittenbetont	中央重点
+Modell	型号
+Modus 	模式 
+Modus M, RAW oder JPEG, fester Weißabgleich	模式 M, RAW 或 JPEG, 固定白平衡
+Modus M, Verschlusszeit BULB	模式 M, 快门速度 BULB
+Modus · Zeit · Blende	模式 · 快门 · 光圈
+Motiverkennung	主体识别
+Motorzoom	电动变焦
+Mo–Fr	周一–周五
+nach 	 等待 
+nach Verzögerung	延迟后
+Nachtszene	夜景
+Name	名称
+Neigung	水平
+Nein	否
+Netz (SSID)	网络 (SSID)
+Netzwerk	网络
+Neue Bilder senden	发送新照片
+Neuer MCP-Token 	新 MCP 令牌 
+nicht angegeben	未指定
+nicht eingerichtet	未设置
+nicht unterstützt	不支持
+nicht verfügbar	不可用
+Niedrig	低
+noch keine Taste gemeldet	尚未报告按键
+noch nicht abgeglichen	尚未同步
+noch nicht gestartet	尚未启动
+noch nichts verarbeitet	尚未处理任何内容
+NT Neutral, zum Bearbeiten	NT 中性, 便于后期
+nur in P und A	仅在 P 和 A
+nur JPEG	仅 JPEG
+Nur mit Fokusfeld „Flex. Spot“	仅限对焦区域自由点
+nur mit nativem Dekoder und Sony-cRAW	仅限原生解码器与 Sony cRAW
+nur RAW (ARW)	仅 RAW (ARW)
+nur Wiedergabe	仅播放
+Objektiv	镜头
+Objektiv-Firmware	镜头固件
+Ordner 	文件夹 
+Ortszeit	本地时间
+Passiver Modus abgelehnt (	被动模式被拒 (
+Pause bis Zeitfenster, 	暂停至时间窗口,
+Pause zwischen Aufnahmen	拍摄间暂停
+Peaking-Farbe	峰值颜色
+Pfeile: Ausschnitt  ·  Löschen: Mitte  ·  Mitte: nächste Stufe  ·  MENU: Ende	方向键： 区域 · 删除： 居中 · 中央： 下一级 · MENU： 结束
+Pfeile: verschieben  ·  Löschen: Mitte  ·  Mitteltaste: fertig	方向键： 移动 · 删除： 居中 · 中央按钮： 完成
+Phasen-AF	相位检测 AF
+Piepton	提示音
+Plattform (API)	平台 (API)
+Platz 	位置 
+PNG-Farbtiefe	PNG 色深
+Pop-Farbe	流行色
+Porträt	人像
+Position 	位置 
+Posten hinzufügen …	添加项目 …
+Protokoll	日志
+Prozent	百分比
+PT Porträt, weiche Haut	PT 人像, 柔肤
+Quadratraster	方形网格
+Qualität	质量
+Rad links	滚轮向左
+Rad rechts	滚轮向右
+Rad unten	滚轮向下
+Rampe angehalten bei 	渐变停止于 
+Rampe anhalten	停止渐变
+Rampe: Dauer	渐变： 时长
+Rampe: Ziel-Intervall	渐变： 目标间隔
+Rauschmind. Langzeitbel.	长曝光降噪
+RAW-Daten leer	RAW 数据为空
+RAW-Kompression 	RAW 压缩 
+RAW-Übernahme testen	测试 RAW 传输
+Referenz 	参考 
+Referenz …	参考 …
+Reihe	包围
+Reihe Anz.	包围张数
+Reihe Einzel	包围单张
+Reihe EV	包围 EV
+Reihe Serie	包围连拍
+Reihe Stufe	包围级差
+Reihe WB/DRO: Stufe	包围 WB/DRO： 级差
+Reihe: Anzahl Bilder	包围： 照片数量
+Reihe: Belichtungsstufe	包围： 曝光级差
+Reihe: Reihenfolge	包围： 顺序
+Reihenf.	顺序
+Reihenfolge	顺序
+Restaufnahmen	剩余可拍
+Restaufnahmen anzeigen	显示剩余可拍
+Retro-Foto	复古照片
+RM Lang	长时间降噪
+Rot	红
+Rote Augen	红眼
+Rote-Augen-Reduzierung	减轻红眼
+Router (Gateway)	路由器 (网关)
+Rückweg in die App	返回应用
+Sattes Monochrom	浓郁黑白
+Sa–So	周六–周日
+Scharfstellen	对焦
+Schatten	阴影
+Schnell	快
+Schneller	更快
+Schreiben abgelehnt (	写入被拒 (
+Schrittweite	步长
+Schwarzweiß	黑白
+Schärfe	锐度
+sehr gut	很好
+Seitenverhältnis	宽高比
+Selbstausl.	自拍定时
+Selbstauslöser abgebrochen	自拍定时已取消
+sendet 	正在发送 
+Serie	连拍
+Serie Hi	连拍 Hi
+Serie Lo	连拍 Lo
+Serie Mid	连拍 Mid
+Server	服务器
+Server antwortet nicht	服务器无响应
+SH Hell und luftig	SH 明亮轻盈
+Sichere Zone	安全区
+Signal	信号
+Signalton	提示音
+Soft Skin-Effekt	柔肤效果
+Sommerzeit automatisch (EU)	夏令时自动 (欧盟)
+Sonnenaufgang	日出
+Sonnenunterg.	日落
+Sonnenuntergang	日落
+Sony-Uhr (EXIF)	Sony 时钟 (EXIF)
+Sony-Uhr geht 	Sony 时钟走时 
+Sony-Uhr stimmt	Sony 时钟准确
+Sortieren und doppelte entfernen	排序并去重
+Speicher 	内存 
+Speichern nicht möglich: 	无法保存：
+Speichern/Laden	保存/载入
+Spielzeugkamera	玩具相机
+Spot-Größe	点测光大小
+Stand	状态
+Standard	标准
+Standard (Fokusfeld / Mittel-AF-Verriegelung)	标准 (对焦区域 / 中央锁定 AF)
+Standardbelegung	默认分配
+Standardliste	默认列表
+Standby in der App	应用内待机
+Start	开始
+Start in 	开始于 
+startet OM Kamera	启动 OM Kamera
+Startverzögerung	启动延迟
+Startzeit	开始时间
+Startzeit Minute	开始时间 分钟
+Startzeit Stunde	开始时间 小时
+Status	状态
+Sternspuren, Lichtspuren	星轨、光轨
+Stil	风格
+Stil: Kontrast	风格： 对比度
+Stil: Schärfe	风格： 锐度
+Stil: Sättigung	风格： 饱和度
+stimmt (	准确 (
+Summe	总和
+Sättigung	饱和度
+Tageslicht	日光
+Taste AEL	AEL 按钮
+Taste C1	C1 按钮
+Taste C2	C2 按钮
+Tasten am Objektiv	镜头上的按钮
+Teilfarbe	局部彩色
+Tief	深
+Timer 	定时 
+täglich	每日
+Tägliches Zeitfenster	每日时间窗口
+Uhr	时钟
+Uhr 	时钟 
+Uhr: 	时钟：
+Uhrzeit	时间
+um Uhrzeit	在指定时间
+unbekannte Aktion	未知操作
+unbekanntes Ergebnis 	未知结果 
+ungültige Antwort (Stratum 	无效响应 (层级 
+Unterwasser	水下
+Verarbeitung (RAW)	处理 (RAW)
+Verarbeitung abbrechen	取消处理
+Verarbeitung wird abgebrochen	正在取消处理
+verbindet …	正在连接 …
+Verbindung	连接
+Verbindung beendet	连接已断开
+Verbindung prüfen	检查连接
+Verrechnen: Anzahl Bilder	合成： 照片数量
+Verschlusszeit steht nicht auf BULB	快门速度未设为 BULB
+Verwacklungsgefahr	有抖动风险
+vom Stativ	使用三脚架
+Von Karte laden	从存储卡载入
+vor jeder Aufnahme	每次拍摄前
+Voraussetzung	要求
+Vorschaufilm	预览视频
+VV Lebhaft	VV 鲜艳
+VV2 Kräftig und klar	VV2 强烈清晰
+Warnhinweise	警告提示
+wartet auf neue Bilder	等待新照片
+wartet auf WLAN	等待 Wi-Fi
+Wasserwaage	水平仪
+Wasserwaage: Kamera liefert keine Sensordaten	水平仪： 相机不提供传感器数据
+WB-Feinkorrektur A–B	WB 微调 A–B
+WB-Feinkorrektur G–M	WB 微调 G–M
+WB-Reihe	WB 包围
+Weichzeichnung	柔焦
+Weiß	白
+Weißabgleich	白平衡
+Welche Bilder	哪些照片
+weniger Rauschen	噪点更少
+Wert wählen, ENTER, dann Rad	选择数值, 按 ENTER, 然后转动滚轮
+wie Kamera	与相机相同
+Wiedergabe-Taste	播放按钮
+wird ausgeschaltet	正在关机
+wird eingeschaltet	正在开机
+Wirkt nach dem nächsten Start der App	下次启动应用后生效
+WLAN in der App	应用内 Wi-Fi
+Wochentage	星期
+Wolkig	多云
+Zebra	斑马纹
+Zebra ein/aus	斑马纹开/关
+Zebra: 	斑马纹：
+zeigt App-Liste	显示应用列表
+Zeit 	时间 
+Zeit %.4f s, Grenze %.4f s	时间 %.4f 秒, 上限 %.4f 秒
+Zeit hinzufügen	添加时间
+Zeitfenster bis	时间窗口至
+Zeitfenster von	时间窗口自
+Zeitraffer (LRT)	延时摄影 (LRT)
+Zeitraffer gestartet: alle 	延时摄影已启动： 每 
+Zeitrafferfilm	延时摄影视频
+Zeitrafferfilm nicht möglich: 	无法生成延时视频：
+Zeitserver	时间服务器
+Zeitserver wird gefragt …	正在询问时间服务器 …
+Zoomwippe	变焦拨杆
+ZR 	延时 
+zuletzt: 	上次：
+Zum Ändern	修改方法
+Zustand	状态
+Zusätzlich speichern als	另存为
+Übertragung von 	传输 
+weiter in 	继续于 
+leer	空
+WLAN	Wi-Fi
+Festbrennweite	定焦镜头
+E-Mount	E 卡口
+fest	固定
+Firmware	固件
+Grund	原因
+Dateien	个文件
+Aufnahmen	张
+gesperrt	已锁定
+Zeitraffer	延时摄影
+Akku nur 	电池仅 
+Akku	电池
+Modell: 	型号: 
+Firmware: 	固件: 
+API-Version: 	API 版本: 
+Android: 	安卓版本: 
+App: 	应用: 
+Akku: 	电池: 
+Modus: 	模式: 
+Moduswahlrad: 	模式拨盘: 
+Zeit/Blende: 	快门/光圈: 
+Fokus: Status 	对焦: 状态 
+Fokusfelder: 	对焦区域数: 
+Oberfläche: 	界面: 
+Sensoren: 	传感器: 
+Moduswahlrad	模式拨盘
+Sensoren	传感器
+Code fehlt oder falsch	代码缺失或错误
+Token fehlt oder falsch	令牌缺失或错误
+Version oder Link ungültig	版本或链接无效
+zeit_ms fehlt (Millisekunden seit 1970, UTC)	缺少 zeit_ms（1970 年以来的毫秒数，UTC）
+ verfügbar	 可用
+re:^Letzte (\d+) Bilder verrechnen$	合成最近 $1 张照片
+re:^Letzte (\d+) RAWs verrechnen$	合成最近 $1 张 RAW
+sofort	立即
+APS-C-Modus	APS-C 模式
+unbekannt	未知
+aktiv (Faktor 1,5)	开 (系数 1.5)
+aus (Vollformat)	关 (全画幅)
+re:^(\d+) mm \((\d+) mm KB\)$	$1 mm ($2 mm 等效)
+re:^1/\((\d+),(\d+) × Brennweite\), Standard$	1/($1.$2 × 焦距), 标准
+re:^1/\((\d+) × Brennweite\), Standard$	1/($1 × 焦距), 标准
+App-Version	应用版本
+Update-Hinweis	更新提示
+Ein · prüft über die Fernsteuerung	开 · 由遥控页面检查
+re:^(\d+(?:\.\d+)*) · (\d+(?:\.\d+)*) verfügbar$	$1 · $2 可用
+re:^(\d+(?:\.\d+)*) · aktuell$	$1 · 已是最新
+re:^Update (\S+) verfügbar – Setup → App-Version$	更新 $1 可用 – 设置 → 应用版本
+re:^(\d+(?:\.\d+)*) verfügbar( · .*)?$	$1 可用$2
+RAW-Format	RAW 格式
+komprimiert	压缩
+unkomprimiert	未压缩
+SteadyShot-Brennweite	SteadyShot 焦距
+vom Objektiv	来自镜头
+manuell	手动
+Brennweite (manuell)	焦距 (手动)
+Brennw.	焦距
+Manuelles Objektiv	手动镜头
+Objektivdaten	镜头数据
+Größte Blende	最大光圈
+Eingestellte Blende	设定光圈
+Name im EXIF	EXIF 中的名称
+Objektivdaten für EXIF und SteadyShot aktiv	镜头数据用于 EXIF 与防抖 已启用
+Objektivdaten aus	镜头数据关闭
+re:^Ein · (.+)$	开 · $1
+Übertragung (FTP/SMB)	传输 (FTP/SMB)
+Verbindung wird geprüft …	正在检查连接 …
+Übertragung ist noch nicht eingerichtet (Fernsteuerungsseite im Browser)	传输尚未设置 (浏览器中的遥控页面)
+re:^Verbindung in Ordnung: (.*), signiert\)$	连接正常： $1, 已签名)
+re:^Verbindung in Ordnung: (.*), verschlüsselt\)$	连接正常： $1, 已加密)
+re:^Verbindung in Ordnung: (.*)$	连接正常： $1
+Benutzer oder Passwort falsch	用户名或密码错误
+kein Schreibrecht	无写入权限
+Freigabe nicht gefunden	未找到共享
+Datenträger voll	磁盘已满
+re:^nach (\d+) min$	$1 分钟后
+re:^ · nächste in (.*)$	· 下次 $1 后
+
+re:^Intervall startet in (.*)$	$1 后开始间隔
+re:^Aufnahme in (.*)$	$1 后拍摄

@@ -88,7 +88,7 @@ public class MainActivity extends Activity implements SurfaceHolder.Callback, Ca
     @Override
     public void applyLanguage() {
         L.init(this, getSharedPreferences("ui", MODE_PRIVATE).getInt("lang", 0));
-        Log.info("Sprache: " + (L.english() ? "English" : "Deutsch"));
+        Log.info("Sprache: " + L.name());
         redraw();
     }
 

@@ -27,7 +27,17 @@ public class OverlayView extends View {
     /** Text paint: measures in the display language, like drawText draws (see {@link L}) */
     private final TextPaint text = new TextPaint();
 
-    private static final class TextPaint extends Paint {
+    /**
+     * Text of the live view display, menus and the Fn grid. Measures in the display language, the
+     * same way drawText draws (see {@link L}), and switches to the bundled Chinese font, because
+     * the fonts of the camera have no CJK glyphs. That font has one weight only, so bold text is
+     * faked with {@link #setFakeBoldText}.
+     */
+    public static final class TextPaint extends Paint {
+        private static Typeface cjk;
+        private static boolean cjkTried;
+        static Context ctx;
+
         TextPaint() {
             super(Paint.ANTI_ALIAS_FLAG);
         }
@@ -41,6 +51,34 @@ public class OverlayView extends View {
         float rawWidth(String s) {
             return super.measureText(s);
         }
+
+        @Override
+        public Typeface setTypeface(Typeface tf) {
+            boolean bold = tf != null && (tf == Typeface.DEFAULT_BOLD || tf.isBold());
+            Typeface f = cjk();
+            if (L.chinese() && f != null) {
+                super.setTypeface(f);
+                setFakeBoldText(bold);
+                return f;
+            }
+            if (isFakeBoldText()) {
+                setFakeBoldText(false);
+            }
+            return super.setTypeface(tf);
+        }
+
+        /** The bundled Chinese font, or null if it cannot be read */
+        private static Typeface cjk() {
+            if (!cjkTried && ctx != null) {
+                cjkTried = true;
+                try {
+                    cjk = Typeface.createFromAsset(ctx.getAssets(), "font/zh.ttf");
+                } catch (Exception e) {
+                    Log.error("font", e);
+                }
+            }
+            return cjk;
+        }
     }
     private final RectF rect = new RectF();
     private final android.graphics.Path bolt = new android.graphics.Path();
@@ -48,6 +86,7 @@ public class OverlayView extends View {
     public OverlayView(Context context) {
         super(context);
         stroke.setStyle(Paint.Style.STROKE);
+        TextPaint.ctx = context;
         text.setTypeface(Typeface.DEFAULT);
     }
 

@@ -6,3 +6,4 @@ local.properties
 .idea/
 __pycache__/
 *.pyc
+.dsh-build/
